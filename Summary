@@ -1,0 +1,9 @@
+
+Windows Server Backup & Bare Metal Recovery
+Windows Server 2025, VMware Workstation, Windows Server Backup, Active Directory
+
+Configured full server backups and automated backup schedules using Windows Server Backup in an Active Directory environment.
+
+Simulated OS disk failure and successfully performed Bare Metal Recovery (BMR) using Windows Recovery Environment (WinRE).
+
+Diagnosed and resolved recovery error 0x80042414 using DiskPart and virtual disk configuration troubleshooting.
