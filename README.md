@@ -37,8 +37,7 @@ A Windows Server 2025 Domain Controller (DC01) was used to simulate an operating
 
 ## Lab Architecture
 
-![Lab Architecture](architecture/lab-architecture.png)
-## Lab Architecture
+
 
 ```mermaid
 flowchart TD
